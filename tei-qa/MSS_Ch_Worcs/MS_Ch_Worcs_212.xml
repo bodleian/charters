@@ -1,0 +1,84 @@
+<?xml-model href="https://raw.githubusercontent.com/bodleian/CEI2TEI/master/tei_cei.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="charter_270204">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MS. Ch. Worcs. 212</title>
+            <respStmt xml:id="BOD">
+               <resp>Cataloguer</resp>
+               <persName>Bodleian library staff</persName>
+            </respStmt>
+          
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Special Collections, Bodleian Libraries</publisher>
+            <address>
+               <orgName type="department">Special Collections</orgName>
+               <orgName type="unit">Bodleian Libraries</orgName>
+               <orgName type="institution">University of Oxford</orgName>
+               <street>Weston Library, Broad Street</street>
+               <settlement>Oxford</settlement>
+               <postCode>OX1 3BG</postCode>
+               <country>United Kingdom</country>
+            </address>
+            <distributor>
+               <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
+            </distributor>
+            <!--Availability statement will be added here-->
+            <idno type="msID">MS_Ch_Worcs_212</idno>
+            <idno type="collection">Worcs. (Worcestershire)</idno>
+            <idno type="catalogue">Western</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="MS_Ch_Worcs_212" xml:lang="en">
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <region type="county">Oxfordshire</region>
+                  <settlement>Oxford</settlement>
+                  <institution>University of Oxford</institution>
+                  <repository>Bodleian Library</repository>
+                  <collection>Worcestershire</collection>
+                  <idno type="shelfmark">MS. Ch. Worcs. 212</idno>
+                  <idno type="ieArk">ark:29072/x05x21th76x4</idno><idno type="crArk">ark:29072/x06108vd6076</idno><altIdentifier>
+                     <idno type="orderableItem">MS. Ch. Worcs. c. 4</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <msItem>
+                     <p>Grant in fee and inheritance by the convent of Wenloc [<orgName key="org_112050">Wenlock</orgName>] to Robert de Hurchote of all the land of Chirhulle [<placeName key="place_111819">Churchill near Kidderminster</placeName>] that pertains to the monastery of St James of Dudeleia [<orgName key="org_112051">Dudley, dependant priory of Wenlock</orgName>]; rendering half a mark yearly to the brothers of that monastery as is set out in the charter of the prior of Dudeleia. Hiis testibus: Hutredo capellano; Ricardo filio eius; Ricardo de Linleia; Reimundo filio Gold'; Rogero Dispensario; Rogero filio Radulpho; Waltero de Bekeb'; Radulpho de Hibernia; Thoma de Sunfor'; Radulpho Borruario; Roberto de Braci; Hugone filio Ade; et multis aliis. <origDate notAfter="1200" notBefore="1180">[12th century, late]</origDate>.</p>
+                  </msItem>
+               </msContents>
+               <authDesc>
+                  <seal><p>Badly damaged and fragmentary but apparently the design illustrated by Rose Graham, "The History of the Alien Priory of Wenlock", <title>Journal of the British Archaeological Association</title>, 3rd Series, Vol. 4 (1939), 117–140, plate XXII, no. 1, and thought to be the first seal of the <orgName key="org_112050">convent of Wenlock</orgName>: St. Milburga (?) seated, her left hand out-stretched, her right holding a rod or sceptre</p>
+                  </seal>
+               </authDesc>
+               <history>
+                  <provenance>Muniments of the Lyttelton family in the possession of Rt. Hon. Viscount Cobham, at Hagley Hall, Worcestershire, in 1893, when calendared (see bibliography)</provenance>
+                  <provenance>His sale, Sotheby's, 12 December 1978, lot 1, with plate.</provenance>
+                  <acquisition>Purchased. </acquisition>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>
+                           <p>Description by Matthew Holford, 2026.</p>
+                          
+                        </source>
+                     </recordHist>
+                  </adminInfo>
+                  <listBibl>
+                     <bibl>Calendar: <title>Descriptive catalogue of the charters &amp; muniments of the Lyttelton family in the possession of the Rt. Hon. Viscount Cobham, at Hagley hall, Worcestershire</title>, ed. Isaac Herbert Jeayes (1893), no. 1</bibl>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <revisionDesc>
+         <change when="2026-10">First online publication</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <p><!--Body paragraph provided for validation and future transcription--></p>
+      </body>
+   </text>
+</TEI>
